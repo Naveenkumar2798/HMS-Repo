@@ -15,17 +15,17 @@ spring:
               - id: patient-service
                 uri: lb://patient-service
                 predicates:
-                  -Path=/api/patients/**
+                  - Path=/api/patients/**
 
               - id: doctor-service
                 uri: lb://doctor-service
                 predicates:
-                  -Path=/api/doctors/**
+                  - Path=/api/doctors/**
 
               - id: appointment-service
                 uri: lb://appointment-service
                 predicates:
-                  -Path=/api/appointments/**
+                  - Path=/api/appointments/**
 
               - id: medical-record-service
                 uri: lb://medical-record-service
